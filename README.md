@@ -1,0 +1,1 @@
+This bot basically conducts coordinates to adress and vice versa convertation. It can be accessed via provided link in "About" section but requires execution of Golang application with all environmental values filled.
